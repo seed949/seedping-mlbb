@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SeedPing" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF0F5</item>
+        <item name="android:statusBarColor">#F48FB1</item>
+    </style>
+</resources>
